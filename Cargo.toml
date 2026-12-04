@@ -74,7 +74,7 @@ hnsw_rs = "0.3"
 # Server
 axum = { version = "0.8", features = ["ws", "macros"] }
 tower = "0.5"
-tower-http = { version = "0.6", features = ["trace", "cors", "compression-br", "fs"] }
+tower-http = { version = "0.7", features = ["trace", "cors", "compression-br", "fs"] }
 rust-embed = "8"
 jsonwebtoken = "9"
 tera = "1"
