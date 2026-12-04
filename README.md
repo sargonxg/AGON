@@ -1,5 +1,7 @@
 # AGON
 
+[![CI](https://github.com/sargonxg/AGON/actions/workflows/ci.yml/badge.svg)](https://github.com/sargonxg/AGON/actions/workflows/ci.yml)
+
 [Engineer tour](docs/TOUR.md)
 
 <!-- tacitus-practical-entry -->
