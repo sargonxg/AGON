@@ -86,7 +86,7 @@ console = "0.15"
 dialoguer = "0.11"
 
 # Document parsing
-pulldown-cmark = "0.12"
+pulldown-cmark = "0.13"
 
 # Testing
 proptest = "1"
