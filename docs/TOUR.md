@@ -15,7 +15,15 @@ cd AGON
 - `CITATION.cff` — how to cite
 - `SECURITY.md` / `SUPPORT.md` — reporting paths
 
-## 3. Build/test when the pinned toolchain is available
+## 3. Check the pinned toolchain
+
+```sh
+bash scripts/doctor.sh
+```
+
+`scripts/doctor.sh` compares active `rustc`/`cargo` (and listed components) to `rust-toolchain.toml`, and on Linux also checks for OpenSSL via `pkg-config`. Follow its next-step lines before building.
+
+## 4. Build/test when the pinned toolchain is available
 
 ```sh
 rustup show
@@ -24,6 +32,6 @@ cargo test --workspace
 
 If `rustup` cannot install the pinned toolchain in your environment, treat that as an environment constraint, not a repository defect. Prefer CI once Actions is intentionally enabled for publish-safe workflows.
 
-## 4. What to inspect next
+## 5. What to inspect next
 
 Use the README architecture/docs index. Do not treat example outputs as production-ready conclusions without review receipts where the project defines them.

@@ -10,6 +10,7 @@ Thanks for your interest. Until v0.1.0 ships, AGON is in **active solo build**.
 
 ## Dev loop
 ```
+bash scripts/doctor.sh                   # rustc/cargo vs rust-toolchain.toml
 docker compose up -d                     # Postgres + pgvector
 cargo build
 cargo test --workspace

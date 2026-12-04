@@ -94,11 +94,12 @@ Core design principles:
 
 ## Build and inspect locally
 
-Requirements vary by feature. A recent Rust toolchain is sufficient to inspect the workspace and run components that do not require external services.
+Requirements vary by feature. The workspace pins Rust **1.95.0** in `rust-toolchain.toml` (with `rustfmt` and `clippy`). On Linux hosts, OpenSSL development headers (`pkg-config` / `libssl-dev`) are needed for some crates. Run the bootstrap check first:
 
 ```bash
 git clone https://github.com/sargonxg/AGON.git
 cd AGON
+bash scripts/doctor.sh
 cargo test --workspace
 cargo run -p aco-server --bin agon-server
 ```
