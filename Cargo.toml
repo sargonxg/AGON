@@ -47,7 +47,7 @@ futures = "0.3"
 parking_lot = "0.12"
 once_cell = "1"
 uuid = { version = "1", features = ["v4", "serde"] }
-secrecy = { version = "0.8", features = ["serde"] }
+secrecy = { version = "0.10", features = ["serde"] }
 governor = "0.6"
 bytes = "1"
 
