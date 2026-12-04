@@ -6,9 +6,10 @@ authors:
   - given-names: Giulio
     family-names: Catanzariti
     affiliation: TACITUS
-    email: hello@tacitus.me
+    email: giulio@tacitus.me
 repository-code: "https://github.com/sargonxg/AGON"
-url: "https://www.tacitus.me"
+url: "https://github.com/sargonxg/AGON"
+license: Apache-2.0
 abstract: >-
   AGON is an experimental Rust research system for representing actors, claims,
   interests, constraints, leverage, commitments, events, narratives,
