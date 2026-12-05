@@ -1,5 +1,7 @@
 # AGON
 
+
+**Verify in ~10 minutes:** [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md)
 [![CI](https://github.com/sargonxg/AGON/actions/workflows/ci.yml/badge.svg)](https://github.com/sargonxg/AGON/actions/workflows/ci.yml)
 
 [Engineer tour](docs/TOUR.md) · [Advantage (<10 min)](docs/ADVANTAGE.md)
