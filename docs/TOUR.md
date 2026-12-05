@@ -32,6 +32,14 @@ cargo test --workspace
 
 If `rustup` cannot install the pinned toolchain in your environment, treat that as an environment constraint, not a repository defect. Prefer CI once Actions is intentionally enabled for publish-safe workflows.
 
-## 5. What to inspect next
+## 5. Policy-engineer advantage (<10 minutes)
+
+```sh
+bash scripts/demo_advantage.sh
+```
+
+Runs doctor, the focused evidence CLI test, and the committed exact/forged quotation fixtures. Read [ADVANTAGE.md](ADVANTAGE.md) for the inspectable win (source-span integrity).
+
+## 6. What to inspect next
 
 Use the README architecture/docs index. Do not treat example outputs as production-ready conclusions without review receipts where the project defines them.

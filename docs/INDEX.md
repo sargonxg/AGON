@@ -7,6 +7,8 @@ Navigation map for AGON documentation. Keep small.
 | Doc | Purpose |
 |---|---|
 | [`../README.md`](../README.md) | What AGON is, quick start, API |
+| [`TOUR.md`](TOUR.md) | Engineer orientation path |
+| [`ADVANTAGE.md`](ADVANTAGE.md) | Policy-engineer advantage + `<10 min` verify (`scripts/demo_advantage.sh`) |
 | [`DEMO_RECIPES.md`](DEMO_RECIPES.md) | **Copy-paste curl recipes for every endpoint** — fastest way to verify it works |
 | [`AGON_GUIDE.md`](AGON_GUIDE.md) | Operator's guide — start/stop, cost shape, day-by-day flow |
 | [`BUILD_PLAN_PERCEPTION.md`](BUILD_PLAN_PERCEPTION.md) | The 15-prompt build plan (~90 days) |

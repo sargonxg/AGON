@@ -7,6 +7,7 @@ One-button start/stop for the dev environment.
 | Command | What it does | Time | Cost after |
 |---|---|---|---|
 | `bash scripts/doctor.sh` | Check rustc/cargo vs `rust-toolchain.toml` (+ OpenSSL on Linux) | ~1s | $0 |
+| `bash scripts/demo_advantage.sh` | Doctor + evidence CLI test + exact/forged span demo | ~few min first build | $0 |
 | `bash scripts/agon-up.sh` | Cloud Run min=1, Cloud SQL RUNNING, smoke test | ~30s | ~$3–8/day active |
 | `bash scripts/agon-down.sh` | Cloud Run min=0, Cloud SQL STOPPED | ~10s | ~$0.20–0.50/day |
 | `bash scripts/agon-status.sh` | Show current state | ~5s | — |

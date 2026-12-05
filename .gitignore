@@ -19,6 +19,7 @@ node_modules/
 .cargo/git
 /dist
 /out
+/artifacts/
 *.sqlite
 *.sqlite-journal
 
