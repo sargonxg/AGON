@@ -28,4 +28,6 @@ cargo run --locked -p aco-cli -- verify-evidence \
   --span examples/evidence-check/span.json
 ```
 
+Fixture notes: [examples/evidence-check/README.md](../examples/evidence-check/README.md).
+
 See also: [TOUR.md](TOUR.md), [evidence-verification.md](evidence-verification.md), [DEMO_RECIPES.md](DEMO_RECIPES.md).

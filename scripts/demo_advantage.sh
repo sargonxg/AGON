@@ -46,5 +46,7 @@ echo "advantage=source-span verification: exact quotes pass; forged display quot
 echo "exact_fixture=$GOOD"
 echo "forged_fixture=$BAD"
 echo "docs=docs/evidence-verification.md"
+echo "docs_path=$ROOT/docs/evidence-verification.md"
+echo "fixtures_readme=examples/evidence-check/README.md"
 echo "next: cargo test --workspace  # fuller suite when time allows"
 exit 0
